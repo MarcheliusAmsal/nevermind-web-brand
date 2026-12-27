@@ -13,11 +13,12 @@ export default function AboutPage() {
           <span className="block text-[10px] font-extrabold uppercase tracking-[0.4em] text-[#4A4A4F] mb-6">
             Kultur &amp; Identitas
           </span>
-          <h1 className="font-display font-extrabold text-5xl sm:text-7xl md:text-[92px] leading-[0.92] uppercase tracking-tighter text-brand-dark mb-8">
-            Tentang Kami
+          <h1 className="font-display font-extrabold text-[clamp(2rem,10vw,3rem)] sm:text-7xl md:text-[92px] leading-[0.96] sm:leading-[0.92] uppercase tracking-tighter text-brand-dark mb-8 max-w-full">
+            <span className="block whitespace-nowrap">Tentang</span>
+            <span className="block whitespace-nowrap">Kami</span>
           </h1>
-          <p className="text-sm sm:text-lg font-medium text-[#4A4A4F] max-w-2xl mx-auto leading-relaxed">
-            Nevermind lahir dari kebutuhan akan pakaian yang tidak hanya estetis, namun mampu beradaptasi dengan ritme hidup urban yang dinamis.
+          <p className="text-sm sm:text-lg font-medium text-[#4A4A4F] max-w-[22rem] sm:max-w-2xl mx-auto leading-relaxed">
+            Nevermind lahir dari kebutuhan akan pakaian yang tidak hanya estetis, namun mampu beradaptasi dengan kebutuhan tren style terutama dikalangan muda.
           </p>
         </div>
       </section>
@@ -26,9 +27,9 @@ export default function AboutPage() {
         <div className="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
           <div>
             <span className="text-[10px] font-extrabold uppercase tracking-[0.22em] text-brand-muted mb-3 block">
-              Narasi Brand
+              Tentang Nevermind Brand
             </span>
-            <h2 className="font-display font-extrabold text-4xl uppercase tracking-tight">Dibalik Presisi</h2>
+            <h2 className="font-display font-extrabold text-3xl sm:text-4xl uppercase tracking-tight break-words">Sekilas Nevermind</h2>
           </div>
           <div className="space-y-6 text-sm sm:text-base text-brand-muted leading-loose">
             <p>

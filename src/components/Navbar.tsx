@@ -75,10 +75,10 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 bg-white border-b border-brand-border">
       <div className="flex items-stretch justify-between h-[68px]">
-        <div className="flex items-center px-5 sm:px-8 border-r border-brand-border shrink-0">
+        <div className="flex items-center px-4 sm:px-8 border-r border-brand-border shrink-0">
           <Link
             href="/"
-            className="font-display font-extrabold text-base sm:text-xl tracking-[0.18em] text-brand-dark uppercase whitespace-nowrap"
+            className="font-display font-extrabold text-sm sm:text-xl tracking-[0.18em] text-brand-dark uppercase whitespace-nowrap"
           >
             NEVERMIND
           </Link>
@@ -156,7 +156,7 @@ export default function Navbar() {
           ) : (
             <Link
               href="/login"
-              className="flex items-center px-4 sm:px-6 text-[10px] font-bold uppercase tracking-widest whitespace-nowrap text-brand-dark hover:bg-neutral-50 transition-colors duration-200"
+              className="flex items-center px-3 sm:px-6 text-[10px] font-bold uppercase tracking-widest whitespace-nowrap text-brand-dark hover:bg-neutral-50 transition-colors duration-200"
             >
               Masuk
             </Link>
@@ -167,7 +167,7 @@ export default function Navbar() {
             onClick={() => setMobileOpen((v) => !v)}
             aria-label="Toggle menu navigasi"
             aria-expanded={mobileOpen}
-            className="lg:hidden flex items-center justify-center w-12 hover:bg-neutral-50 transition-colors"
+            className="lg:hidden flex items-center justify-center w-10 sm:w-12 hover:bg-neutral-50 transition-colors"
           >
             {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -181,7 +181,7 @@ export default function Navbar() {
                 showToast("Admin tidak dapat membeli produk");
               }
             }}
-            className="relative flex items-center justify-center w-14 sm:w-[72px] bg-brand-dark text-white hover:bg-neutral-800 transition-colors"
+            className="relative flex items-center justify-center w-12 sm:w-[72px] bg-brand-dark text-white hover:bg-neutral-800 transition-colors"
           >
             <ShoppingBag className="w-[18px] h-[18px]" />
             <span className="absolute top-3.5 right-3 min-w-[16px] h-4 px-1 rounded-full bg-white text-brand-dark text-[10px] font-bold flex items-center justify-center">

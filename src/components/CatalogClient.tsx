@@ -63,7 +63,7 @@ export default function CatalogClient({ initialProducts }: CatalogClientProps) {
               Katalog Koleksi
             </h1>
             <p className="text-xs sm:text-sm font-medium text-brand-muted max-w-md leading-relaxed">
-              Kurasi jaket workwear, sepatu kulit &amp; kanvas, serta raw selvedge denim dengan rasio visual 1:1 bersih.
+              Lihat berbagai koleksi product nevermind yang tersedia.
             </p>
           </div>
           <div className="w-full md:w-64 px-6 sm:px-10 py-8 flex flex-col justify-end">

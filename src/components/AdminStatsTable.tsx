@@ -40,6 +40,8 @@ export default function AdminStatsTable() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [actionError, setActionError] = useState<string | null>(null);
+  const [stockInputs, setStockInputs] = useState<Record<number, string>>({});
+  const [updatingStockId, setUpdatingStockId] = useState<number | null>(null);
 
   async function loadStats() {
     setLoading(true);
@@ -78,13 +80,43 @@ export default function AdminStatsTable() {
     setActionError(data.error || "Gagal memperbarui status pesanan.");
   }
 
+  async function addStock(id: number) {
+    const amount = Number(stockInputs[id]);
+    if (!Number.isInteger(amount) || amount <= 0) {
+      setActionError("Jumlah stok harus bilangan bulat positif.");
+      return;
+    }
+
+    setActionError(null);
+    setUpdatingStockId(id);
+    try {
+      const res = await fetch(`/api/admin/products/${id}/stock`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ amount }),
+      });
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}));
+        setActionError(data.error || "Gagal menambah stok produk.");
+        return;
+      }
+
+      setStockInputs((current) => ({ ...current, [id]: "" }));
+      await loadStats();
+    } catch {
+      setActionError("Gagal menambah stok produk.");
+    } finally {
+      setUpdatingStockId(null);
+    }
+  }
+
   const totalAdmin = stats?.roleCounts.find((r) => r.role === "admin")?.total ?? 0;
   const totalUser = stats?.roleCounts.find((r) => r.role === "user")?.total ?? 0;
 
   return (
     <div className="space-y-8">
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <p className="text-xs text-brand-muted">Data diambil langsung dari Neon PostgreSQL melalui endpoint terproteksi <code className="bg-brand-card px-1.5 py-0.5">/api/admin/stats</code>.</p>
+        <p className="text-xs text-brand-muted">Ringkasan data aktual penjualan.</p>
         <button
           type="button"
           onClick={loadStats}
@@ -299,6 +331,7 @@ export default function AdminStatsTable() {
               <tr className="border-b border-brand-border text-[10px] font-extrabold uppercase tracking-widest text-brand-muted">
                 <th className="px-6 py-3.5">Produk</th>
                 <th className="px-6 py-3.5">Stok</th>
+                <th className="px-6 py-3.5">Tambah Stok</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-brand-border">
@@ -306,6 +339,39 @@ export default function AdminStatsTable() {
                 <tr key={p.id}>
                   <td className="px-6 py-3.5 font-bold">{p.name}</td>
                   <td className="px-6 py-3.5 tabular-nums">{p.stock}</td>
+                  <td className="px-6 py-3.5">
+                    <div className="flex items-center gap-2">
+                      <label
+                        htmlFor={`stock-${p.id}`}
+                        className="text-[10px] font-bold uppercase tracking-wider text-brand-muted"
+                      >
+                        Jumlah
+                      </label>
+                      <input
+                        id={`stock-${p.id}`}
+                        type="number"
+                        min="1"
+                        step="1"
+                        inputMode="numeric"
+                        value={stockInputs[p.id] ?? ""}
+                        onChange={(event) =>
+                          setStockInputs((current) => ({
+                            ...current,
+                            [p.id]: event.target.value,
+                          }))
+                        }
+                        className="w-24 border border-brand-border bg-white px-3 py-2 text-xs tabular-nums cursor-text"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => addStock(p.id)}
+                        disabled={updatingStockId === p.id}
+                        className="border border-brand-dark px-3 py-2 text-[10px] font-bold uppercase tracking-wider hover:bg-brand-dark hover:text-white active:scale-[0.98] transition-colors duration-200 cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"
+                      >
+                        {updatingStockId === p.id ? "Menambah..." : "Tambah"}
+                      </button>
+                    </div>
+                  </td>
                 </tr>
               ))}
             </tbody>

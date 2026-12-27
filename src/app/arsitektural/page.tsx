@@ -37,16 +37,16 @@ export default async function ArsitekturalPage() {
           </div>
           <div className="relative z-10 min-w-0 grid grid-cols-2 gap-4">
             <div className="aspect-square bg-white border border-brand-border overflow-hidden">
-              <img src="/images/products/jacket-tan-detroit.jpg" alt="Detroit Tan Canvas Jacket" width={600} height={600} className="w-full h-full object-cover" />
+              <img src="/images/products/jacket-tan-detroit.jpg" alt="Detroit Tan Canvas Jacket" width={600} height={600} className="w-full h-full object-cover grayscale" />
             </div>
             <div className="aspect-square bg-white border border-brand-border overflow-hidden">
-              <img src="/images/products/jeans-raw-selvedge.jpg" alt="Raw Indigo Selvedge Denim" width={600} height={600} className="w-full h-full object-cover" />
+              <img src="/images/products/jeans-raw-selvedge.jpg" alt="Raw Indigo Selvedge Denim" width={600} height={600} className="w-full h-full object-cover grayscale" />
             </div>
             <div className="aspect-square bg-white border border-brand-border overflow-hidden">
-              <img src="/images/products/shoes-high-canvas-lifestyle.jpg" alt="High-Top Canvas Scythe Sneakers" width={600} height={600} className="w-full h-full object-cover" />
+              <img src="/images/products/shoes-high-canvas-lifestyle.jpg" alt="High-Top Canvas Scythe Sneakers" width={600} height={600} className="w-full h-full object-cover grayscale" />
             </div>
             <div className="aspect-square bg-white border border-brand-border overflow-hidden">
-              <img src="/images/products/jacket-dark-olive.jpg" alt="Dark Olive Active Jacket" width={600} height={600} className="w-full h-full object-cover" />
+              <img src="/images/products/jacket-dark-olive.jpg" alt="Dark Olive Active Jacket" width={600} height={600} className="w-full h-full object-cover grayscale" />
             </div>
           </div>
         </div>

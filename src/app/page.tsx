@@ -22,9 +22,9 @@ export default async function HomePage() {
               <span className="block max-w-full">LOOKS GOOD.</span>
             </h1>
             <p className="text-sm md:text-base font-medium text-[#4A4A4F] max-w-sm mb-10 leading-relaxed">
-              Mendefinisikan ulang pakaian fungsional dengan pendekatan minimalis arsitektural. Dibuat untuk mobilitas tinggi di lingkungan urban.
+                Nevermind hadir dengan style yang berbeda dengan menggabungkan estetika monokrom, fungsionalitas, dan kualitas premium untuk memenuhi kebutuhan tren fashion dikalangan muda.
             </p>
-            <div className="flex flex-wrap gap-4">
+            <div className="hidden lg:flex flex-wrap gap-4">
               <Link
                 href="/catalog"
                 className="px-9 py-4 bg-brand-dark text-white rounded-full text-[11px] font-bold uppercase tracking-[0.2em] hover:bg-neutral-800 transition-colors"
@@ -40,21 +40,37 @@ export default async function HomePage() {
             </div>
           </div>
 
-          <div className="relative z-10 min-w-0 flex items-center justify-center">
-            <div className="w-full max-w-[480px] aspect-square bg-white border border-brand-border shadow-xl overflow-hidden">
-              <img
-                src="/images/products/jacket-olive-vintage.jpg"
-                alt="Vintage Olive Hooded Jacket NEVERMIND"
-                width={480}
-                height={480}
-                fetchPriority="high"
-                className="w-full h-full object-cover"
-              />
+          <div className="relative z-10 min-w-0 flex flex-col items-center justify-center">
+            <div className="relative w-full max-w-[480px]">
+              <div className="w-full aspect-square bg-white border border-brand-border shadow-xl overflow-hidden">
+                <img
+                  src="/images/products/hero-section-model.jpe"
+                  alt="Model mengenakan koleksi NEVERMIND"
+                  width={736}
+                  height={1308}
+                  fetchPriority="high"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="absolute -bottom-6 -left-2 sm:-left-6 w-28 h-28 sm:w-36 sm:h-36 bg-white border border-brand-border p-4 flex items-center justify-center">
+                <span className="text-[10px] font-bold uppercase tracking-widest leading-loose text-center">
+                  NEVERMIND<br />EST. 2026<br />SUB/ID
+                </span>
+              </div>
             </div>
-            <div className="absolute -bottom-6 -left-2 sm:-left-6 w-28 h-28 sm:w-36 sm:h-36 bg-white border border-brand-border p-4 flex items-center justify-center">
-              <span className="text-[10px] font-bold uppercase tracking-widest leading-loose text-center">
-                NEVERMIND<br />EST. 2026<br />SUB/ID
-              </span>
+            <div className="grid grid-cols-2 w-full max-w-[480px] gap-2 mt-12 lg:hidden">
+              <Link
+                href="/catalog"
+                className="flex items-center justify-center px-2 py-3 bg-brand-dark text-white rounded-full text-[10px] font-bold uppercase tracking-[0.12em] hover:bg-neutral-800 transition-colors"
+              >
+                Ke Katalog
+              </Link>
+              <Link
+                href="/arsitektural"
+                className="flex items-center justify-center px-2 py-3 border border-brand-dark text-brand-dark rounded-full text-[10px] font-bold uppercase tracking-[0.12em] hover:bg-brand-dark hover:text-white transition-colors"
+              >
+                Arsitektural
+              </Link>
             </div>
           </div>
         </div>
@@ -63,10 +79,10 @@ export default async function HomePage() {
       {/* Featured Products (1:1 Grid from Neon DB) */}
       <section className="py-20 sm:py-24 px-5 sm:px-10 md:px-20 border-b border-brand-border">
         <div className="max-w-[1440px] mx-auto">
-          <div className="flex items-end justify-between mb-12 sm:mb-16 gap-4">
+          <div className="flex flex-col items-start sm:flex-row sm:items-end sm:justify-between mb-12 sm:mb-16 gap-4">
             <div>
               <span className="text-[10px] font-extrabold uppercase tracking-[0.2em] text-brand-muted mb-2 block">
-                Kurasi Neon DB
+                Produk Paling Laris Nevermind
               </span>
               <h2 className="font-display font-extrabold text-3xl sm:text-4xl uppercase tracking-tight">
                 Koleksi Unggulan

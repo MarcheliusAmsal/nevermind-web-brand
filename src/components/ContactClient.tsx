@@ -43,7 +43,7 @@ export default function ContactClient() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
                   <label htmlFor="c-name" className="block text-[10px] font-bold uppercase tracking-widest text-brand-muted mb-1.5">Nama Lengkap *</label>
-                  <input id="c-name" required className="w-full border border-neutral-300 px-4 py-3 text-sm focus:border-brand-dark focus:outline-none" placeholder="Nadia Pratama" />
+                  <input id="c-name" required className="w-full border border-neutral-300 px-4 py-3 text-sm focus:border-brand-dark focus:outline-none" placeholder="Budi Setiawan" />
                 </div>
                 <div>
                   <label htmlFor="c-email" className="block text-[10px] font-bold uppercase tracking-widest text-brand-muted mb-1.5">Email *</label>

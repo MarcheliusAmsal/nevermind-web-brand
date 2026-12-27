@@ -166,8 +166,7 @@ async function seed() {
            price = EXCLUDED.price,
            description = EXCLUDED.description,
            color = EXCLUDED.color,
-           sizes = EXCLUDED.sizes,
-           stock = EXCLUDED.stock
+           sizes = EXCLUDED.sizes
          RETURNING id`,
         [p.name, p.slug, p.category, p.price, p.description, p.color, p.sizes, p.stock]
       );

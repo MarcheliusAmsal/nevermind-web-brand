@@ -17,7 +17,9 @@ export default async function Footer() {
               NEVERMIND
             </Link>
             <p className="text-xs text-brand-muted leading-loose">
-              Mendefinisikan ulang pakaian fungsional dengan pendekatan minimalis arsitektural. Dibuat dengan presisi untuk mobilitas urban.
+              Nevermind lahir dari kebutuhan akan pakaian yang tidak hanya estetis, namun mampu beradaptasi dengan kebutuhan tren style terutama dikalangan muda.
+              Tren fashion yang terus berubah menuntut pakaian yang tidak hanya mengikuti gaya, tetapi juga memberikan kenyamanan dan fleksibilitas bagi penggunanya.
+
             </p>
           </div>
 
