@@ -29,7 +29,7 @@ export default function ContactPage() {
             <Mail className="w-6 h-6" />
             <div>
               <h3 className="text-[10px] font-extrabold uppercase tracking-widest text-brand-muted mb-1">Email Customer Service</h3>
-              <p className="text-sm font-bold">care@nevermind.id</p>
+              <p className="text-sm font-bold">care@nevermind.com</p>
             </div>
           </div>
           <div className="p-10 sm:p-14 flex flex-col gap-4">

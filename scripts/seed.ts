@@ -186,8 +186,8 @@ async function seed() {
     }
 
     const testUsers = [
-      { name: "Customer Nevermind", email: "user@nevermind.id", password: "user123", role: "user" as const },
-      { name: "Admin Nevermind", email: "admin@nevermind.id", password: "admin123", role: "admin" as const },
+      { name: "Customer Nevermind", email: "user@nevermind.com", password: "user123", role: "user" as const },
+      { name: "Admin Nevermind", email: "admin@nevermind.com", password: "admin123", role: "admin" as const },
     ];
 
     console.log("Seeding test users via Better Auth API...");

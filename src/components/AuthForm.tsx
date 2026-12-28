@@ -134,7 +134,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
               minLength={2}
               value={name}
               onChange={(e) => setName(e.target.value)}
-              placeholder="Nadia Pratama"
+              placeholder="Budi Setiawan"
               className="w-full border border-neutral-300 px-4 py-3 text-sm focus:border-brand-dark focus:outline-none"
             />
           </div>
@@ -151,7 +151,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="nama@nevermind.id"
+            placeholder="nama@nevermind.com"
             className="w-full border border-neutral-300 px-4 py-3 text-sm focus:border-brand-dark focus:outline-none"
           />
         </div>
