@@ -151,7 +151,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="nama@nevermind.com"
+            placeholder="nama@gmail.com"
             className="w-full border border-neutral-300 px-4 py-3 text-sm focus:border-brand-dark focus:outline-none"
           />
         </div>
